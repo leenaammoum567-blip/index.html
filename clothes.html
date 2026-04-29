@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الملابس - LZ</title>
+    <link rel="stylesheet" href="clothes.css" />
+</head>
+<body>
+
+     <nav class="navbar">
+        <div class="logo">
+            <span class="lz-text">لِزْ</span>
+            <span class="heritage-text">التراث الفلسطيني</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="ready-made.html">التشكيلة الجاهزة</a></li>
+            <li><a href="mix.html">منوعات</a></li>
+            <li><a href="clothes.html" class="active">الملابس</a></li>
+            <li><a href="pillows.html" >مخدات</a></li>
+             <li><a href="who we are.html">من نحن</a></li>
+          
+        </ul>
+
+
+    <section class="gallery">
+
+        <div class="card">
+            <div class="image-wrap">
+                <img src="image/الاثواب/thob1.jpg" alt="ثوب مطرز 1" />
+               
+            </div>
+            <div class="card-info">
+                <h3>ثوب مطرز 1</h3>
+                <p class="desc">تصميم أنيق بلمسة تراثية راقية.</p>
+
+                <div class="selectors">
+                    <div class="field">
+                        <label>القياس</label>
+                        <select class="size-select" onchange="updateMeasurements(this)">
+                            <option value="" selected disabled>اختاري القياس</option>
+                            <option value="S">Small (S)</option>
+                            <option value="M">Medium (M)</option>
+                            <option value="L">Large (L)</option>
+                        </select>
+                        
+                    </div>
+
+                    <div class="field">
+                        <label>اللون</label>
+                        <select class="color-select">
+                            <option>أسود</option>
+                            <option>أوف وايت</option>
+                            <option>زيتي</option>
+                            <option>خمري</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="measurements">
+                    <h4>قياسات المقاس المختار</h4>
+                    <div class="measure-grid">
+                        <div><span>الكتف</span><strong class="shoulder"></strong></div>
+                        <div><span>الصدر</span><strong class="chest"></strong></div>
+                        <div><span>الخصر</span><strong class="waist"></strong></div>
+                        <div><span>الطول</span><strong class="length"></strong></div>
+                        <div><span>طول الكم</span><strong class="sleeve"></strong></div>
+                    </div>
+                </div>
+
+                <button onclick="addToCart('ثوب مطرز ,200$')">اطلب الان</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image-wrap">
+                <img src="image/الاثواب/thob2.jpg" alt="ثوب مطرز 2" />
+            </div>
+            <div class="card-info">
+                <h3>ثوب مطرز 2</h3>
+                <p class="desc">خيار كلاسيكي مميز للمناسبات والإطلالات الراقية.</p>
+
+                <div class="selectors">
+                    <div class="field">
+                        <label>القياس</label>
+                        <select class="size-select" onchange="updateMeasurements(this)">
+                            <option value="" selected disabled>اختاري القياس</option>
+                            <option value="S">Small (S)</option>
+                            <option value="M">Medium (M)</option>
+                            <option value="L">Large (L)</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label>اللون</label>
+                        <select class="color-select">
+                            <option>أسود</option>
+                            <option>أوف وايت</option>
+                            <option>زيتي</option>
+                            <option>خمري</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="measurements">
+                    <h4>قياسات المقاس المختار</h4>
+                    <div class="measure-grid">
+                        <div><span>الكتف</span><strong class="shoulder"></strong></div>
+                        <div><span>الصدر</span><strong class="chest"></strong></div>
+                        <div><span>الخصر</span><strong class="waist"></strong></div>
+                        <div><span>الطول</span><strong class="length"></strong></div>
+                        <div><span>طول الكم</span><strong class="sleeve"></strong></div>
+                    </div>
+                </div>
+
+                <button class="order-btn" onclick="addToCart(this)">اطلب الآن</button>
+            </div>
+        </div>
+        
+
+        <div class="card">
+            <div class="image-wrap">
+                <img src="image/الاثواب/thob3.jpg" alt="ثوب مطرز 3" />
+            </div>
+            <div class="card-info">
+                <h3>ثوب مطرز 3</h3>
+                <p class="desc">تفاصيل تطريز جذابة بطابع فلسطيني أصيل.</p>
+
+                <div class="selectors">
+                    <div class="field">
+                        <label>القياس</label>
+                        <select class="size-select" onchange="updateMeasurements(this)">
+                            <option value="" selected disabled>اختاري القياس</option>
+                            <option value="S">Small (S)</option>
+                            <option value="M">Medium (M)</option>
+                            <option value="L">Large (L)</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label>اللون</label>
+                        <select class="color-select">
+                            <option>أسود</option>
+                            <option>أوف وايت</option>
+                            <option>زيتي</option>
+                            <option>خمري</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="measurements">
+                    <h4>قياسات المقاس المختار</h4>
+                    <div class="measure-grid">
+                        <div><span>الكتف</span><strong class="shoulder"></strong></div>
+                        <div><span>الصدر</span><strong class="chest"></strong></div>
+                        <div><span>الخصر</span><strong class="waist"></strong></div>
+                        <div><span>الطول</span><strong class="length"></strong></div>
+                        <div><span>طول الكم</span><strong class="sleeve"></strong></div>
+                    </div>
+                </div>
+
+                <button class="order-btn" onclick="addToCart(this)">اطلب الآن</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image-wrap">
+                <img src="image/الاثواب/thob4.jpg" alt="ثوب مطرز 4" />
+            </div>
+            <div class="card-info">
+                <h3>ثوب مطرز 4</h3>
+                <p class="desc">ستايل هادئ وعملي مع حضور تراثي مميز.</p>
+
+                <div class="selectors">
+                    <div class="field">
+                        <label>القياس</label>
+                        <select class="size-select" onchange="updateMeasurements(this)">
+                            <option value="" selected disabled>اختاري القياس</option>
+                            <option value="S">Small (S)</option>
+                            <option value="M">Medium (M)</option>
+                            <option value="L">Large (L)</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label>اللون</label>
+                        <select class="color-select">
+                            <option>أسود</option>
+                            <option>أوف وايت</option>
+                            <option>زيتي</option>
+                            <option>خمري</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="measurements">
+                    <h4>قياسات المقاس المختار</h4>
+                    <div class="measure-grid">
+                        <div><span>الكتف</span><strong class="shoulder"></strong></div>
+                        <div><span>الصدر</span><strong class="chest"></strong></div>
+                        <div><span>الخصر</span><strong class="waist"></strong></div>
+                        <div><span>الطول</span><strong class="length"></strong></div>
+                        <div><span>طول الكم</span><strong class="sleeve"></strong></div>
+                    </div>
+                </div>
+
+                <button class="order-btn" onclick="addToCart(this)">اطلب الآن</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image-wrap">
+                <img src="image/الاثواب/thob5.jpg" alt="ثوب مطرز 5" />
+            </div>
+            <div class="card-info">
+                <h3>ثوب مطرز 5</h3>
+                <p class="desc">قطعة مريحة وأنيقة تناسب الإطلالات الهادئة.</p>
+
+                <div class="selectors">
+                    <div class="field">
+                        <label>القياس</label>
+                        <select class="size-select" onchange="updateMeasurements(this)">
+                            <option value="" selected disabled>اختاري القياس</option>
+                            <option value="S">Small (S)</option>
+                            <option value="M">Medium (M)</option>
+                            <option value="L">Large (L)</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label>اللون</label>
+                        <select class="color-select">
+                            <option>أسود</option>
+                            <option>أوف وايت</option>
+                            <option>زيتي</option>
+                            <option>خمري</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="measurements">
+                    <h4>قياسات المقاس المختار</h4>
+                    <div class="measure-grid">
+                        <div><span>الكتف</span><strong class="shoulder"></strong></div>
+                        <div><span>الصدر</span><strong class="chest"></strong></div>
+                        <div><span>الخصر</span><strong class="waist"></strong></div>
+                        <div><span>الطول</span><strong class="length"></strong></div>
+                        <div><span>طول الكم</span><strong class="sleeve"></strong></div>
+                    </div>
+                </div>
+
+                <button class="order-btn" onclick="addToCart(this)">اطلب الآن</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image-wrap">
+                <img src="image/الاثواب/thob6.jpg" alt="ثوب مطرز 6" />
+            </div>
+            <div class="card-info">
+                <h3>ثوب مطرز 6</h3>
+                <p class="desc">تفصيل أنيق يوازن بين الفخامة والبساطة.</p>
+
+                <div class="selectors">
+                    <div class="field">
+                        <label>القياس</label>
+                        <select class="size-select" onchange="updateMeasurements(this)">
+                            <option value="" selected disabled>اختاري القياس</option>
+                            <option value="S">Small (S)</option>
+                            <option value="M">Medium (M)</option>
+                            <option value="L">Large (L)</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label>اللون</label>
+                        <select class="color-select">
+                            <option>أسود</option>
+                            <option>أوف وايت</option>
+                            <option>زيتي</option>
+                            <option>خمري</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="measurements">
+                    <h4>قياسات المقاس المختار</h4>
+                    <div class="measure-grid">
+                        <div><span>الكتف</span><strong class="shoulder"></strong></div>
+                        <div><span>الصدر</span><strong class="chest"></strong></div>
+                        <div><span>الخصر</span><strong class="waist"></strong></div>
+                        <div><span>الطول</span><strong class="length"></strong></div>
+                        <div><span>طول الكم</span><strong class="sleeve"></strong></div>
+                    </div>
+                </div>
+
+               <button class="order-btn" onclick="addToCart(this)">اطلب الآن</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image-wrap">
+                <img src="image/الاثواب/thob7.jpg" alt="ثوب مطرز 7" />
+            </div>
+            <div class="card-info">
+                <h3>ثوب مطرز 7</h3>
+                <p class="desc">روح تراثية ناعمة مع حضور أنثوي جميل.</p>
+
+                <div class="selectors">
+                    <div class="field">
+                        <label>القياس</label>
+                        <select class="size-select" onchange="updateMeasurements(this)">
+                            <option value="" selected disabled>اختاري القياس</option>
+                            <option value="S">Small (S)</option>
+                            <option value="M">Medium (M)</option>
+                            <option value="L">Large (L)</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label>اللون</label>
+                        <select class="color-select">
+                            <option>أسود</option>
+                            <option>أوف وايت</option>
+                            <option>زيتي</option>
+                            <option>خمري</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="measurements">
+                    <h4>قياسات المقاس المختار</h4>
+                    <div class="measure-grid">
+                        <div><span>الكتف</span><strong class="shoulder"></strong></div>
+                        <div><span>الصدر</span><strong class="chest"></strong></div>
+                        <div><span>الخصر</span><strong class="waist"></strong></div>
+                        <div><span>الطول</span><strong class="length"></strong></div>
+                        <div><span>طول الكم</span><strong class="sleeve"></strong></div>
+                    </div>
+                </div>
+
+            <button class="order-btn" onclick="addToCart(this)">اطلب الآن</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image-wrap">
+                <img src="image/الاثواب/thob8.jpg" alt="ثوب مطرز 8" />
+            </div>
+            <div class="card-info">
+                <h3>ثوب مطرز 8</h3>
+                <p class="desc">لمسة كلاسيكية أنيقة مناسبة لمختلف الأذواق.</p>
+
+                <div class="selectors">
+                    <div class="field">
+                        <label>القياس</label>
+                        <select class="size-select" onchange="updateMeasurements(this)">
+                            <option value="" selected disabled>اختاري القياس</option>
+                            <option value="S">Small (S)</option>
+                            <option value="M">Medium (M)</option>
+                            <option value="L">Large (L)</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label>اللون</label>
+                        <select class="color-select">
+                            <option>أسود</option>
+                            <option>أوف وايت</option>
+                            <option>زيتي</option>
+                            <option>خمري</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="measurements">
+                    <h4>قياسات المقاس المختار</h4>
+                    <div class="measure-grid">
+                        <div><span>الكتف</span><strong class="shoulder"></strong></div>
+                        <div><span>الصدر</span><strong class="chest"></strong></div>
+                        <div><span>الخصر</span><strong class="waist"></strong></div>
+                        <div><span>الطول</span><strong class="length"></strong></div>
+                        <div><span>طول الكم</span><strong class="sleeve"></strong></div>
+                    </div>
+                </div>
+
+              <button class="order-btn" onclick="addToCart(this)">اطلب الآن</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image-wrap">
+                <img src="image/الاثواب/thob9.jpg" alt="ثوب مطرز 9" />
+            </div>
+            <div class="card-info">
+                <h3>ثوب مطرز 9</h3>
+                <p class="desc">تصميم غني بالتفاصيل ويعكس هوية المكان.</p>
+
+                <div class="selectors">
+                    <div class="field">
+                        <label>القياس</label>
+                        <select class="size-select" onchange="updateMeasurements(this)">
+                            <option value="" selected disabled>اختاري القياس</option>
+                            <option value="S">Small (S)</option>
+                            <option value="M">Medium (M)</option>
+                            <option value="L">Large (L)</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label>اللون</label>
+                        <select class="color-select">
+                            <option>أسود</option>
+                            <option>أوف وايت</option>
+                            <option>زيتي</option>
+                            <option>خمري</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="measurements">
+                    <h4>قياسات المقاس المختار</h4>
+                    <div class="measure-grid">
+                        <div><span>الكتف</span><strong class="shoulder"></strong></div>
+                        <div><span>الصدر</span><strong class="chest"></strong></div>
+                        <div><span>الخصر</span><strong class="waist"></strong></div>
+                        <div><span>الطول</span><strong class="length"></strong></div>
+                        <div><span>طول الكم</span><strong class="sleeve"></strong></div>
+                    </div>
+                </div>
+
+         <button class="order-btn" onclick="addToCart(this)">اطلب الآن</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image-wrap">
+                <img src="image/الاثواب/thob10.jpg" alt="ثوب مطرز 10" />
+            </div>
+            <div class="card-info">
+                <h3>ثوب مطرز 10</h3>
+                <p class="desc">قطعة نهائية أنيقة بلمسة تراثية مميزة.</p>
+
+                <div class="selectors">
+                    <div class="field">
+                        <label>القياس</label>
+                        <select class="size-select" onchange="updateMeasurements(this)">
+                            <option value="" selected disabled>اختاري القياس</option>
+                            <option value="S">Small (S)</option>
+                            <option value="M">Medium (M)</option>
+                            <option value="L">Large (L)</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label>اللون</label>
+                        <select class="color-select">
+                            <option>أسود</option>
+                            <option>أوف وايت</option>
+                            <option>زيتي</option>
+                            <option>خمري</option>
+                        </select>
+                    </div>
+                </div>
+                
+
+                <div class="measurements">
+                    <h4>قياسات المقاس المختار</h4>
+                    <div class="measure-grid">
+                        <div><span>الكتف</span><strong class="shoulder"></strong></div>
+                        <div><span>الصدر</span><strong class="chest"></strong></div>
+                        <div><span>الخصر</span><strong class="waist"></strong></div>
+                        <div><span>الطول</span><strong class="length"></strong></div>
+                        <div><span>طول الكم</span><strong class="sleeve"></strong></div>
+                    </div>
+                </div>
+
+               <button class="order-btn" onclick="addToCart(this)">اطلب الآن</button>
+            </div>
+        </div>
+         <div class="card">
+            <div class="image-wrap">
+                <img src="image/الاثواب/thob11.jpg" alt="ثوب مطرز 11" />
+            </div>
+            <div class="card-info">
+                <h3>ثوب مطرز 11</h3>
+                <p class="desc">تصميم أنيق بلمسة تراثية راقية.</p>
+
+                <div class="selectors">
+                    <div class="field">
+                        <label>القياس</label>
+                        <select class="size-select" onchange="updateMeasurements(this)">
+                            <option value="" selected disabled>اختاري القياس</option>
+                            <option value="S">Small (S)</option>
+                            <option value="M">Medium (M)</option>
+                            <option value="L">Large (L)</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label>اللون</label>
+                        <select class="color-select">
+                            <option>أسود</option>
+                            <option>أوف وايت</option>
+                            <option>زيتي</option>
+                            <option>خمري</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="measurements">
+                    <h4>قياسات المقاس المختار</h4>
+                    <div class="measure-grid">
+                        <div><span>الكتف</span><strong class="shoulder"></strong></div>
+                        <div><span>الصدر</span><strong class="chest"></strong></div>
+                        <div><span>الخصر</span><strong class="waist"></strong></div>
+                        <div><span>الطول</span><strong class="length"></strong></div>
+                        <div><span>طول الكم</span><strong class="sleeve"></strong></div>
+                    </div>
+                </div>
+
+               <button class="order-btn" onclick="addToCart(this)">اطلب الآن</button>
+            </div>
+        </div>
+         <div class="card">
+            <div class="image-wrap">
+                <img src="image/الاثواب/thob12.jpg" alt="ثوب مطرز 12" />
+            </div>
+            <div class="card-info">
+                <h3>ثوب مطرز12</h3>
+                <p class="desc">تصميم أنيق بلمسة تراثية راقية.</p>
+
+                <div class="selectors">
+                    <div class="field">
+                        <label>القياس</label>
+                        <select class="size-select" onchange="updateMeasurements(this)">
+                            <option value="" selected disabled>اختاري القياس</option>
+                            <option value="S">Small (S)</option>
+                            <option value="M">Medium (M)</option>
+                            <option value="L">Large (L)</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label>اللون</label>
+                        <select class="color-select">
+                            <option>أسود</option>
+                            <option>أوف وايت</option>
+                            <option>زيتي</option>
+                            <option>خمري</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="measurements">
+                    <h4>قياسات المقاس المختار</h4>
+                    <div class="measure-grid">
+                        <div><span>الكتف</span><strong class="shoulder"></strong></div>
+                        <div><span>الصدر</span><strong class="chest"></strong></div>
+                        <div><span>الخصر</span><strong class="waist"></strong></div>
+                        <div><span>الطول</span><strong class="length"></strong></div>
+                        <div><span>طول الكم</span><strong class="sleeve"></strong></div>
+                    </div>
+                </div>
+
+                <button class="order-btn" onclick="addToCart(this)">اطلب الآن</button>
+            </div>
+        </div>
+
+    </section>
+    </nav>
+</body>
+</html>

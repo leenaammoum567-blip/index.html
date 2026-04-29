@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>سلة التسوق - LZ</title>
+    <link rel="stylesheet" href="style.css.css">
+    <style>
+        /* تنسيق بسيط خاص بجدول السلة */
+        .cart-container { padding: 50px; max-width: 800px; margin: auto; }
+        .cart-table { width: 100%; border-collapse: collapse; margin-bottom: 20px; }
+        .cart-table th, .cart-table td { border-bottom: 1px solid #ddd; padding: 15px; text-align: center; }
+        .total-section { text-align: left; font-size: 1.2rem; font-weight: bold; }
+        .checkout-btn { 
+            display: block; width: 100%; padding: 15px; 
+            background: #b38b59; color: white; text-align: center; 
+            text-decoration: none; margin-top: 20px; border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="cart-container">
+        <h2>سلة التسوق الخاصة بك</h2>
+        <table class="cart-table">
+            <thead>
+                <tr>
+                    <th>المنتج</th>
+                    <th>السعر</th>
+                    <th>الكمية</th>
+                    <th>الإجمالي</th>
+                </tr>
+            </thead>
+            <tbody id="cart-items">
+                </tbody>
+        </table>
+        
+        <div class="total-section">
+            الإجمالي: <span id="cart-total">0</span> دينار
+        </div>
+
+        <a href="checkout.html" class="checkout-btn">متابعة عملية الشراء</a>
+        <br>
+        <a href="index.html" style="text-align: center; display: block;">العودة للتسوق</a>
+    </div>
+
+    <script>
+        // كود بسيط لعرض البيانات المخزنة في المتصفح
+        function displayCart() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const cartTable = document.getElementById('cart-items');
+            let total = 0;
+
+            cartTable.innerHTML = cart.map(item => {
+                total += item.price * item.quantity;
+                return `
+                    <tr>
+                        <td>${item.name}</td>
+                        <td>${item.price}</td>
+                        <td>${item.quantity}</td>
+                        <td>${item.price * item.quantity}</td>
+                    </tr>
+                `;
+            }).join('');
+
+            document.getElementById('cart-total').innerText = total;
+        }
+        displayCart();
+    </script>
+</body>
+</html>
